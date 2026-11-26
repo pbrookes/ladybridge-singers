@@ -10,8 +10,7 @@ cover: https://github.com/pbrookes/jekyll-theme-hydure/blob/master/cover.jpg?raw
 | Alan Beedie | Musical director, copyright officer, reservations & publicity, archive officer |
 | Christine Deacon | Accompanist |
 | Kathryn Whitfield | Chair |
-| Bernadette Murphy | Vice-chair |
-| Bernadette Murphy | Choir secretary |
+| Bernadette Murphy | Vice-chair, choir secretary |
 | Jacqui Cook | Treasurer & librarian
 | Janet Constantine | Almoner |
 | Sandra Scruton | Committee member |
